@@ -5,6 +5,9 @@ Subscription rules determine how the subscription endpoint would correspond to d
 rules are tried from top to bottom respectively until one matches the request.
 in case none of the rules match, the response would be empty.
 
+
+The rules in the picture are the default values right now. first rule for v2rayN matches versions higher than 6.40, and returns xray custom config. older versions fall in the next rule.
+The first rule for v2rayNG matches 1.8.16+ and returns xray custom config, otherwise the next rule returns base64-links. 
 ## Other settings
 ![image](https://github.com/khodedawsh/marzneshin/assets/156741006/befef225-5120-4c15-ab34-247994a7b88b)
 
